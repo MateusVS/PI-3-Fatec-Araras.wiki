@@ -1,4 +1,4 @@
-**Histórico Games**
+**Histórico **
 <br>
 Os games fazem parte do dia- dia  de apaixonados por tecnologia, por  quem gosta de competir, fãs de heróis ou seja, hoje todos jogam games desde  netos até avós.
 O primeiro game surgiu pra causar entretenimento
