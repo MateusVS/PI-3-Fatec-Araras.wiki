@@ -1,4 +1,5 @@
 **Histórico Games**
+<br>
 Os games fazem parte do dia- dia  de apaixonados por tecnologia, por  quem gosta de competir, fãs de heróis ou seja, hoje todos jogam games desde  netos até avós.
 O primeiro game surgiu pra causar entretenimento
  O físico Willian Higinbotham  criou  o primeiro game  “Tennis for two” (1958)para manter os visitantes do laboratório Broockhaven entretidos. 
