@@ -1,0 +1,1 @@
+Permitir que o usuário possa unir características de 2 ou mais heróis e compartilhar o herói criado
