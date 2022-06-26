@@ -8,7 +8,9 @@ As medidas de distanciamento social e o aumento de horas em casa tornou os games
 As vendas de games dispararam durante a quarentena, e as empresas de jogos viram seu faturamento aumentar em 2020 e 2021.
 **Similares**
 Pensando no contexto atual (aumento do uso de games com a pandemia) analisamos as opções de entretenimento para o público geek, gamer,  são poucas opções vale destacar:
+
 https://factoryofheroes.com/
+
 Site de RPG que cria personagens através de cards disponíveis nele
 Site com plano de assinaturas R$5,00 R$10,00, R$20,00 ou R$100,00 por mês
 O site foi lançado em 2009, em 13 anos foi lançado 5 ou 6 versões novas, não diz quando foi a última atualização.
