@@ -1,4 +1,4 @@
-A partir do canvas tivemos nossas atividades divididas em Sprints
+A partir do canvas tivemos nossas atividades divididas em Sprints<br>
 **06/05**
  * Escolha do tema do projeto e Api utilizada
 * Visão do Produto
